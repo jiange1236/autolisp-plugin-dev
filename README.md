@@ -170,7 +170,7 @@ scripts/
 
 ## 许可
 
-[MIT](LICENSE) © 2026 周子健
+[MIT](LICENSE) © 2026 jiange1236
 
 文档中的版本结论引用自 Autodesk 官方帮助文档，其内容版权归 Autodesk 所有；
 函数分类体系参考自 autolisp.cn（明经通道），代码模式部分参考自 cad-dev-framework。
