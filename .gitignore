@@ -1,0 +1,16 @@
+# AutoCAD compiled output
+*.fas
+*.vlx
+*.prv
+*.dbg
+
+# Temp / editor
+*.tmp
+*~
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
